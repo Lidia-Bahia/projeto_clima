@@ -1,7 +1,22 @@
 # Projeto de Análise Climática
 
-Este projeto tem como objetivo analisar dados climáticos para a Metropolitana do Recife (PE), utilizando dados públicos do INMET.
+Este projeto tem como objetivo analisar dados climáticos da Região Metropolitana do Recife (PE), com foco inicial em precipitação, utilizando dados públicos do INMET.
 
-Os resultados serão apresentados de forma simples e acessível para a população.
+As informações são tratadas e analisadas em Python para gerar visualizações simples e conteúdos acessíveis à população.
 
-Status: Em desenvolvimento
+## Progresso atual
+- Leitura e tratamento de dados meteorológicos
+- Gráfico de precipitação anual
+- Gráficos mensais comparativos
+- Identificação de anos mais chuvosos
+- Boletins informativos em linguagem simples
+- Boletim visual gerado em Python
+
+## Ferramentas utilizadas
+- Python
+- Pandas
+- Matplotlib
+- Google Colab
+- GitHub
+
+**Status:** Em desenvolvimento
