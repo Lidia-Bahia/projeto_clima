@@ -1,5 +1,6 @@
 \# Projeto de Monitoramento Climático - Região Metropolitana do Recife (PE)
 
+<<<<<<< HEAD
 
 
 Projeto de extensão desenvolvido com o objetivo de analisar dados climáticos históricos da Região Metropolitana do Recife (PE), utilizando dados públicos do INMET e ferramentas de Ciência de Dados em Python.
@@ -238,3 +239,25 @@ O projeto busca aproximar informações climáticas da população por meio de g
 
 Em desenvolvimento.
 
+=======
+Este projeto tem como objetivo analisar dados climáticos da Região Metropolitana do Recife (PE), com foco inicial em precipitação, utilizando dados públicos do INMET.
+
+As informações são tratadas e analisadas em Python para gerar visualizações simples e conteúdos acessíveis à população.
+
+## Progresso atual
+- Leitura e tratamento de dados meteorológicos
+- Gráfico de precipitação anual
+- Gráficos mensais comparativos
+- Identificação de anos mais chuvosos
+- Boletins informativos em linguagem simples
+- Boletim visual gerado em Python
+
+## Ferramentas utilizadas
+- Python
+- Pandas
+- Matplotlib
+- Google Colab
+- GitHub
+
+**Status:** Em desenvolvimento
+>>>>>>> 49f6eb42510cb1a0bfd15c4e98d74288e98fadd9
