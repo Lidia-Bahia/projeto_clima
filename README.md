@@ -2,6 +2,8 @@
 
 Projeto de extensão desenvolvido com o objetivo de analisar dados climáticos históricos da Região Metropolitana do Recife (PE), utilizando dados públicos do INMET e ferramentas de Ciência de Dados em Python.
 
+Este projeto foi desenvolvido como atividade extensionista do curso de Ciência de Dados, com foco na democratização do acesso à informação climática para moradores do bairro de Candeias, em Jaboatão dos Guararapes (PE).
+
 O foco do projeto é transformar dados meteorológicos em informações acessíveis para a população, auxiliando na compreensão de padrões climáticos, eventos extremos e possíveis impactos urbanos relacionados ao clima.
 
 ---
@@ -39,7 +41,7 @@ O foco do projeto é transformar dados meteorológicos em informações acessív
  ## Fonte dos dados
 
 
-Os dados meteorológicos utilizados foram obtidos através do Instituto Nacional de Meteorologia (INMET).
+Os dados meteorológicos utilizados foram obtidos por meio do Banco de Dados Meteorológicos para Ensino e Pesquisa (BDMEP), disponibilizado pelo Instituto Nacional de Meteorologia (INMET).
 
 
  ---
@@ -49,7 +51,7 @@ Os dados meteorológicos utilizados foram obtidos através do Instituto Nacional
 
  - Python
 
- - Pandas
+ - Numpy
 
  - Matplotlib
 
@@ -64,24 +66,19 @@ Os dados meteorológicos utilizados foram obtidos através do Instituto Nacional
 ```text
 
 dados/
-
-├── rec _conv _1996-2020.csv
-
+│
+├── rec_conv_1996_2020.csv
+│
 outputs/
-
-├── chuva/
-
-├── temperatura/
-
+├── cards_informativos/
+├── Chuva/
+├── Temperatura/
+│
 scripts/
-
-├── Analise _precipitacao.ipynb/
-
-├── Analise _temperatura.ipynb/
-
-├── Analise _umidade.ipynb/
-
-├── Preparacao _e _limpeza.ipynb/
+├── Analise_precipitacao.ipynb
+├── Analise_temperatura.ipynb
+├── Analise_umidade.ipynb
+└── Preparacao_e_limpeza.ipynb
 
 
 ```
@@ -148,6 +145,15 @@ scripts/
 
  ---
 
+## Principais resultados
+
+- Identificação dos meses mais chuvosos da série histórica analisada;
+- Identificação dos anos com maiores acumulados de precipitação;
+- Caracterização do comportamento sazonal da temperatura;
+- Produção de gráficos e materiais informativos voltados ao público não técnico;
+- Criação do perfil @clima.candeias para divulgação dos resultados.
+
+---
 
  ## Objetivo extensionista
 
@@ -157,18 +163,15 @@ O projeto busca aproximar informações climáticas da população por meio de g
 
  ---
 
- ## Próximas etapas
+## Possíveis expansões futuras
 
- - Refinamento das visualizações;
-
- - Finalização dos boletins informativos;
-
- - Organização final do repositório;
-
- - Publicação dos resultados finais.
+- Atualização periódica dos boletins climáticos;
+- Inclusão de dados mais recentes;
+- Integração com dados de previsão meteorológica;
+- Ampliação das análises para outros bairros da Região Metropolitana do Recife.
 
  ---
 
  ## Status do projeto
 
-Em desenvolvimento.
+Projeto concluído como atividade extensionista do curso de Ciência de Dados. As análises, visualizações e materiais informativos foram desenvolvidos e disponibilizados para acesso público por meio do perfil [@clima.candeias](https://www.instagram.com/clima.candeias/) no Instagram.
